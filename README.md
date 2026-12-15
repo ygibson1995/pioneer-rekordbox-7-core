@@ -74,3 +74,4 @@ The first launch after conversion rebuilds waveform and beat grid data for the w
 Pioneer, rekordbox, and CDJ are trademarks of their respective owners. Pioneer Rekordbox 7 Core is distributed as a Windows desktop application, and feature availability follows the official releases published by the vendor.
 
 <!-- m:1b1fdb0a9d -->
+
